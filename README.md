@@ -48,4 +48,9 @@ También puedes [descargar el ZIP completo](https://github.com/xonfirex1996/what
 
 [Ver las novedades y todas las descargas](https://github.com/xonfirex1996/whatdowedo-releases/releases/latest).
 
+## Créditos de fauna
+
+- Rugido del puma. Grabación de [Martin Mortensen](https://www.inaturalist.org/observations/238981410), bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se usó un fragmento recortado, filtrado y ajustado de volumen.
+- Aullidos de lobo. Fragmentos recortados y filtrados de una grabación del [National Park Service en Denali](https://www.nps.gov/subjects/sound/sounds-wolf.htm).
+
 Este repositorio contiene únicamente descargas, notas y el manifiesto público de actualizaciones. No contiene el código fuente del juego.
